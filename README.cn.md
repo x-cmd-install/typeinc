@@ -47,18 +47,26 @@ x install typeinc
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 2 | 2 | 0 | 1 | 0 | 6 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 2 | 2 | 0 | 1 | 0 | 6 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [typeinc-1.0.3.tar.gz](https://github.com/AnirudhG07/typeinc/releases/download/v1.0.3/typeinc-1.0.3.tar.gz) | 1.5 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/typeinc) 上共有 **5** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `1.0.3` | ✅ latest |
 
 ## 改进这些数据
 
@@ -69,4 +77,4 @@ typeinc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:25:04Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:36:23Z._
