@@ -54,3 +54,15 @@
     - 2788892716@qq.com
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: typeinc
+  binname: typeinc
+  visiblename: typeinc
+  version: 1.0.3
+  origversion: 1.0.3-1
+  status: newest
+  summary: Ncurses typing speed test with difficulty levels
+  maintainers:
+    - ahp@aur
+  licenses:
+    - Apache-2.0
